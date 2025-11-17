@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base Fortalecedora de Unhas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+ <header class="header">
+  <div class="logo">Unhas de Ouro</div>
+  <nav class="menu">
+    <a href="#produto">Sobre o Produto</a>
+    <a href="#como-usar">Como Usar</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#comprar" class="btn-comprar">Comprar</a>
+  </nav>
+</header>
+
+
+  <!-- Banner Principal -->
+  <section id="produto" class="banner">
+    <h1>Descubra o segredo das unhas saudáveis:<br>conheça nossa base fortalecedora!</h1>
+    <img src="sua-imagem-de-unhas.jpg" alt="Unhas Fortalecidas" />
+    <a href="LINK_DO_CHECKOUT_MERCADO_PAGO" class="btn-comprar">FAZER COMPRA</a>
+    <p class="frete">COM FRETE INCLUSO</p>
+  </section>
+
+  <!-- Seção de Vídeos -->
+<section id="como-usar" class="videos">
+  <h2>Veja como funciona na prática</h2>
+  <div class="video-container">
+    <div class="video-box">
+      <video controls poster="thumb1.jpg">
+        <source src="video1.mp4" type="video/mp4" />
+        Seu navegador não suporta vídeo.
+      </video>
+      <p>Aplicação da base fortalecedora</p>
+    </div>
+    <div class="video-box">
+      <video controls poster="thumb2.jpg">
+        <source src="video2.mp4" type="video/mp4" />
+        Seu navegador não suporta vídeo.
+      </video>
+      <p>Resultado após 2 semanas de uso</p>
+    </div>
+  </div>
+</section>
+
+<!-- Seção de Benefícios -->
+<section class="beneficios">
+  <h2>Por que escolher nossa base fortalecedora?</h2>
+  <div class="beneficios-grid">
+    <div class="beneficio-item">
+      <img src="icone-unha.png" alt="Fortalece unhas" />
+      <p>💅 Fortalece unhas frágeis e quebradiças</p>
+    </div>
+    <div class="beneficio-item">
+      <img src="icone-vitamina.png" alt="Vitaminas" />
+      <p>🧪 Fórmula com vitaminas e ativos naturais</p>
+    </div>
+    <div class="beneficio-item">
+      <img src="icone-brilho.png" alt="Brilho" />
+      <p>✨ Dá brilho e aparência saudável</p>
+    </div>
+    <div class="beneficio-item">
+      <img src="icone-relampago.png" alt="Resultados rápidos" />
+      <p>⚡ Resultados visíveis em poucas semanas</p>
+    </div>
+    <div class="beneficio-item">
+      <img src="icone-caminhao.png" alt="Frete grátis" />
+      <p>🚚 Frete incluso para todo o Brasil</p>
+    </div>
+  </div>
+</section>
+
+<!-- Seção de Depoimentos -->
+<section id="depoimentos" class="depoimentos" id="depoimentos">
+  <h2>O que nossas clientes dizem</h2>
+  <div class="depoimentos-grid">
+    <div class="depoimento-card">
+      <img src="cliente1.jpg" alt="Cliente 1" />
+      <p class="nome">Juliana M.</p>
+      <p class="estrelas">⭐⭐⭐⭐⭐</p>
+      <p class="texto">“Minhas unhas nunca foram tão fortes! A base é maravilhosa.”</p>
+    </div>
+    <div class="depoimento-card">
+      <img src="cliente2.jpg" alt="Cliente 2" />
+      <p class="nome">Renata S.</p>
+      <p class="estrelas">⭐⭐⭐⭐⭐</p>
+      <p class="texto">“Uso há 3 semanas e já vejo diferença. Recomendo demais!”</p>
+    </div>
+    <div class="depoimento-card">
+      <img src="cliente3.jpg" alt="Cliente 3" />
+      <p class="nome">Camila F.</p>
+      <p class="estrelas">⭐⭐⭐⭐</p>
+      <p class="texto">“Produto excelente, entrega rápida e frete grátis. Amei!”</p>
+    </div>
+  </div>
+</section>
+
+<!-- Seção de Oferta com Contador -->
+<section class="oferta" id="comprar">
+  <h2>Garanta já suas unhas fortes e saudáveis!</h2>
+  <p class="preco">Apenas <strong>R$ 39,90</strong> com frete incluso</p>
+
+  <!-- Contador -->
+  <div class="contador">
+    <p>Oferta termina em:</p>
+    <div id="timer">00:00:00</div>
+  </div>
+
+  <a href="LINK_DO_CHECKOUT_MERCADO_PAGO" class="btn-comprar">FAZER COMPRA</a>
+  <p class="garantia">✔ Garantia de satisfação ou seu dinheiro de volta</p>
+
+<!-- Formas de Pagamento Simplificadas -->
+<div class="pagamento-simples">
+  <img src="icon/metodo-de-pagamento.png" alt="Formas de pagamento" />
+  <p>Aceitamos Pix, Cartão de Crédito e Débito</p>
+</div>
+
+</section>
+
+<script>
+  // Define tempo final (ex: 24 horas a partir de agora)
+  const tempoFinal = new Date().getTime() + 24 * 60 * 60 * 1000;
+
+  const timer = document.getElementById("timer");
+  const intervalo = setInterval(() => {
+    const agora = new Date().getTime();
+    const restante = tempoFinal - agora;
+
+    if (restante < 0) {
+      clearInterval(intervalo);
+      timer.innerHTML = "00:00:00";
+      return;
+    }
+
+    const horas = Math.floor((restante % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutos = Math.floor((restante % (1000 * 60 * 60)) / (1000 * 60));
+    const segundos = Math.floor((restante % (1000 * 60)) / 1000);
+
+    timer.innerHTML = `${String(horas).padStart(2, '0')}:${String(minutos).padStart(2, '0')}:${String(segundos).padStart(2, '0')}`;
+  }, 1000);
+</script>
+
+<!-- Seção de Rodapé -->
+<footer class="footer">
+  <div class="footer-logo">Unhas de Ouro</div>
+  
+  <div class="footer-links">
+    <a href="#politica">Política de Troca e Devolução</a>
+    <a href="#termos">Termos de Uso</a>
+    <a href="#privacidade">Política de Privacidade</a>
+  </div>
+  
+  <div class="footer-contato">
+    <p>📱 WhatsApp: (11) 99999-9999</p>
+    <p>✉️ E-mail: contato@unhasdeouro.com</p>
+  </div>
+  
+  <div class="footer-social">
+  <a href="#" target="_blank">
+    <img src="icon/instagram.png" alt="Instagram" />
+  </a>
+  <a href="#" target="_blank">
+    <img src="icon/facebook.png" alt="Facebook" />
+  </a>
+  <a href="#" target="_blank">
+    <img src="icon/tiktok.png" alt="TikTok" />
+  </a>
+</div>
+
+  
+  <p class="footer-copy">© 2025 Unhas de Ouro - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
